@@ -1,0 +1,275 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    padding:20px;
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #03152f,
+        #063e80,
+        #0b5dbf
+    );
+}
+
+.fondo{
+
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(
+        circle at top,
+        rgba(255,255,255,.15),
+        transparent 60%
+    );
+
+    animation:moverFondo 8s infinite alternate;
+}
+
+.linea{
+
+    position:fixed;
+
+    width:500px;
+    height:70px;
+
+    background:#ffd400;
+
+    transform:rotate(-25deg);
+
+    opacity:.9;
+}
+
+.linea1{
+
+    top:-20px;
+    left:-120px;
+}
+
+.linea2{
+
+    bottom:-20px;
+    right:-120px;
+}
+
+.card{
+
+    position:relative;
+    z-index:5;
+
+    width:100%;
+    max-width:500px;
+
+    background:
+    linear-gradient(
+        180deg,
+        rgba(255,255,255,.97),
+        rgba(255,255,255,.92)
+    );
+
+    border-radius:30px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.35);
+
+    animation:entrada 1s ease;
+}
+
+.road{
+
+    color:#0b5dbf;
+
+    font-weight:bold;
+
+    letter-spacing:4px;
+
+    margin-bottom:15px;
+}
+
+.pelota{
+
+    font-size:70px;
+
+    animation:girar 8s linear infinite;
+}
+
+h1{
+
+    margin-top:15px;
+
+    color:#082f63;
+
+    font-size:clamp(
+        2.5rem,
+        8vw,
+        4rem
+    );
+
+    letter-spacing:4px;
+
+    animation:brillo 2s infinite;
+}
+
+h2{
+
+    color:#ff9d00;
+
+    margin-top:10px;
+
+    font-size:1.5rem;
+}
+
+.detalle{
+
+    margin-top:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+}
+
+.item{
+
+    background:#f4f7fb;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    font-weight:600;
+}
+
+.mensaje{
+
+    margin-top:25px;
+
+    color:#444;
+
+    line-height:1.6;
+}
+
+.botones{
+
+    margin-top:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+}
+
+button{
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    background:#0b5dbf;
+
+    color:white;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:scale(1.05);
+}
+
+@keyframes girar{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+@keyframes brillo{
+
+    0%{
+        text-shadow:0 0 5px white;
+    }
+
+    50%{
+        text-shadow:0 0 25px gold;
+    }
+
+    100%{
+        text-shadow:0 0 5px white;
+    }
+}
+
+@keyframes entrada{
+
+    from{
+        opacity:0;
+        transform:scale(.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes moverFondo{
+
+    from{
+        transform:translateY(-15px);
+    }
+
+    to{
+        transform:translateY(15px);
+    }
+}
+
+@media(max-width:600px){
+
+    .card{
+        padding:25px;
+    }
+
+    .pelota{
+        font-size:55px;
+    }
+
+    h1{
+        font-size:2.3rem;
+    }
+}

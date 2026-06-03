@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Stefanno</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div class="fondo"></div>
+
+    <div class="linea linea1"></div>
+    <div class="linea linea2"></div>
+
+    <main class="card">
+
+        <div class="road">
+            ROAD TO GLORY
+        </div>
+
+        <div class="pelota">
+            ⚽
+        </div>
+
+        <h1>STEFANNO</h1>
+
+        <h2>9° CUMPLEAÑOS</h2>
+
+        <div class="detalle">
+
+            <div class="item">
+                📅 Miércoles 03 de Junio
+            </div>
+
+            <div class="item">
+                ⏰ 6:00 PM
+            </div>
+
+            <div class="item">
+                📍 St. 3, GP.29, MZ.D LT.26
+            </div>
+
+            <div class="item">
+                Villa El Salvador
+            </div>
+
+        </div>
+
+        <p class="mensaje">
+            Te invito a celebrar conmigo una tarde llena de diversión,
+            juegos y muchas sorpresas.
+        </p>
+
+        <div class="botones">
+
+            <button onclick="toggleMusic()">
+                🎵 Música
+            </button>
+
+            <button onclick="mostrarConfeti()">
+                🎊 Celebrar
+            </button>
+
+        </div>
+
+    </main>
+
+    <audio id="musica" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
